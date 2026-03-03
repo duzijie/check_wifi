@@ -1,0 +1,37 @@
+# 数据文件
+wifi_data.json
+*.json.bak
+
+# 日志文件
+*.log
+wifi_monitor.log
+
+# 备份目录
+backup/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini

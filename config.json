@@ -1,0 +1,9 @@
+{
+  "check_interval": 5,
+  "ping_timeout": 2,
+  "ping_target": "192.168.50.1",
+  "data_file": "wifi_data.json",
+  "log_file": "wifi_monitor.log",
+  "web_port": 5000,
+  "web_host": "0.0.0.0"
+}
